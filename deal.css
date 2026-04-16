@@ -1,0 +1,13 @@
+.side{
+    height:800px;
+    width:250px;
+    background-color: burlywood;
+     
+}
+.border{
+    border:2px solid black;
+}
+body{
+    background-color: darkorange;
+}
+ 

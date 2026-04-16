@@ -1,0 +1,69 @@
+*{
+    margin:0;
+    font-family: Arial, Helvetica, sans-serif;
+    border:border-box;
+
+}
+.return{
+    height:620px;
+    width:100%;
+    background-color: cadetblue;
+}
+.one{
+    height:500px;
+    width:100%;
+    
+    display:flexbox;
+}
+.one1{
+      
+     background-image: url("amazon_logo.png");
+     background-size:cover;
+     height:80px;
+     width:200px;
+     
+     margin-left:500px;
+     
+     
+}
+.border{
+    border:2px solid white;
+}
+
+.one2{
+      
+      
+     height:415px;
+     width:300px;
+      
+     margin-left:450px;
+     
+     
+}
+.xyz{
+    height:40px;
+    width:292px;
+    border-radius: 10px;
+}
+button{
+    height:40px;
+    width:300px;
+    border-radius:50px;
+    background-color: orange;
+}
+.two{
+    height:135px;
+    width:100%;
+    background-color: aliceblue;
+    display: flexbox;
+     
+     
+}
+.two1{
+    height:60px;
+    width:300px;
+    
+     
+     
+    margin-left: 450px;
+}

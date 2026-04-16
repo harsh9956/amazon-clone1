@@ -1,0 +1,99 @@
+.nav{
+    height:45px;
+    width:100%;
+    background-color:white;
+    text-decoration: none;
+    color:black;
+    display: flex;
+    text-align:center;
+    
+     
+}
+.border{
+    border:2px solid transparent;
+}
+.border:hover{
+    border:2px solid black;
+}
+.img{
+    height:500px;
+    width:100%;
+    
+    display:flex;
+}
+.img1{
+    background-image:url("15.jpg");
+    height:500px;
+    width:520px;
+    background-size:contain;
+     
+
+}
+.text{
+    height:550px;
+    width:450px;
+    background-color:white;
+    display:flexbox;
+    margin-left:5px;
+
+}
+.text1{
+    height:160px;
+    width:450px;
+     
+}
+#button{
+    background-color:black;
+}
+.text2{
+    height:220px;
+    width:450px;
+    
+    display:flexbox;
+}
+#one{
+    height:80px;
+    width:450px;
+     
+}
+#two{
+    height:80px;
+    width:450px;
+     
+    display: flex;
+
+}
+.text3{
+    height:120px;
+    width:450px;
+     
+}
+.cart{
+     height:550px;
+     width:300px;
+}
+.cart1{
+     height:260px;
+     width:300px;
+      
+}
+.cart2{
+    height:260px;
+    width:300px;
+     
+}
+#but1{
+    background-color:rgb(181, 181, 31);
+    height:40px;
+    width:300px;
+    margin-top: 10px;
+    border-radius:20px;
+    
+}
+#but2{
+    background-color: rgb(198, 110, 15);
+    height:40px;
+    width:300px;
+    margin-top: 10px;
+    border-radius:20px;
+}
